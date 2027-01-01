@@ -1,4 +1,15 @@
-# Getting Started with Create React App
+# Newspaper Subscription App
+
+React interface for managing newspaper subscriptions. Its main component defines routes for adding, viewing, searching and deleting subscriptions.
+
+## Getting started
+
+```bash
+npm install
+npm start
+```
+
+Start at `/`. Navigation is defined in `src/App.js`; the screen components are `Addsub`, `Viewsub`, `Searchsub` and `Deletesub`.
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
